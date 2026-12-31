@@ -7,7 +7,7 @@
       "minimo": 49000.0,
       "minimo_fecha": "2026-11-06",
       "metodo": "de_texto+navegador",
-      "fallos_seguidos": 0,
+      "fallos_seguidos": 1,
       "historial": [
         [
           "2026-08-26 13:58",
@@ -17,7 +17,8 @@
           "2026-11-06 15:54",
           49000.0
         ]
-      ]
+      ],
+      "ultimo_error": "ConnectTimeout"
     },
     "refrigerador": {
       "nombre": "Refrigerador",
@@ -26,7 +27,7 @@
       "minimo": 459990.0,
       "minimo_fecha": "2026-09-15",
       "metodo": "de_json_ld",
-      "fallos_seguidos": 193,
+      "fallos_seguidos": 194,
       "historial": [
         [
           "2026-09-15 13:24",
@@ -38,7 +39,7 @@
     "lavadora-secadora": {
       "nombre": "Lavadora/Secadora",
       "precio": 409990.0,
-      "visto": "2026-12-31 03:36",
+      "visto": "2026-12-31 16:23",
       "minimo": 379990.0,
       "minimo_fecha": "2026-10-07",
       "metodo": "de_json_ld",
@@ -117,7 +118,7 @@
       "minimo": 92990.0,
       "minimo_fecha": "2026-09-11",
       "metodo": "de_json_ld",
-      "fallos_seguidos": 30,
+      "fallos_seguidos": 31,
       "historial": [
         [
           "2026-09-11 12:50",
@@ -133,7 +134,7 @@
     "encimera-horno-campana": {
       "nombre": "Encimera/Horno/Campana",
       "precio": 3199900.0,
-      "visto": "2026-12-31 03:36",
+      "visto": "2026-12-31 16:23",
       "minimo": 3199900.0,
       "minimo_fecha": "2026-10-04",
       "metodo": "de_json_ld",
@@ -176,7 +177,7 @@
       "minimo": 61645.0,
       "minimo_fecha": "2026-12-16",
       "metodo": "de_json_ld+navegador",
-      "fallos_seguidos": 30,
+      "fallos_seguidos": 31,
       "historial": [
         [
           "2026-12-16 08:02",
@@ -192,7 +193,7 @@
       "minimo": 28990.0,
       "minimo_fecha": "2026-11-08",
       "metodo": "de_json_ld+navegador",
-      "fallos_seguidos": 104,
+      "fallos_seguidos": 105,
       "historial": [
         [
           "2026-11-08 02:52",
@@ -202,21 +203,21 @@
       "ultimo_error": "precio no encontrado en la página"
     },
     "mesa-de-centro": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "sofa": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "veladores": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "robot-aspiradora-mopa": {
       "nombre": "Robot Aspiradora/Mopa",
       "precio": 409990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:23",
       "minimo": 379990.0,
       "minimo_fecha": "2026-11-24",
       "metodo": "de_json_ld+navegador",
@@ -239,7 +240,7 @@
     "aspiradora": {
       "nombre": "Aspiradora",
       "precio": 79990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:23",
       "minimo": 69990.0,
       "minimo_fecha": "2026-11-24",
       "metodo": "de_json_ld+navegador",
@@ -264,7 +265,7 @@
       ]
     },
     "microondas": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "hervidor": {
@@ -274,7 +275,7 @@
       "minimo": 37990.0,
       "minimo_fecha": "2026-10-30",
       "metodo": "de_json_ld",
-      "fallos_seguidos": 121,
+      "fallos_seguidos": 122,
       "historial": [
         [
           "2026-10-30 14:21",
@@ -284,17 +285,17 @@
       "ultimo_error": "precio no encontrado en la página"
     },
     "ollas-y-sartenes": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "cuchillos-de-cocina": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "vasos": {
       "nombre": "Vasos",
       "precio": 7990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 7990.0,
       "minimo_fecha": "2026-08-26",
       "metodo": "de_json_ld",
@@ -307,13 +308,13 @@
       ]
     },
     "tazas": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "basurero": {
       "nombre": "Basurero",
       "precio": 20990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 20990.0,
       "minimo_fecha": "2026-08-26",
       "metodo": "de_json_ld",
@@ -328,7 +329,7 @@
     "alfombra": {
       "nombre": "Alfombra",
       "precio": 89990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 69990.0,
       "minimo_fecha": "2026-11-26",
       "metodo": "de_json_ld",
@@ -351,7 +352,7 @@
     "plumon": {
       "nombre": "Plumón",
       "precio": 24990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 19990.0,
       "minimo_fecha": "2026-08-27",
       "metodo": "de_json_ld",
@@ -406,7 +407,7 @@
     "almohadas": {
       "nombre": "Almohadas",
       "precio": 29990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 17490.0,
       "minimo_fecha": "2026-09-14",
       "metodo": "de_json_ld",
@@ -485,7 +486,7 @@
     "funda-plumon": {
       "nombre": "Funda Plumón",
       "precio": 39990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 39990.0,
       "minimo_fecha": "2026-08-26",
       "metodo": "de_json_ld",
@@ -508,7 +509,7 @@
     "sabanas": {
       "nombre": "Sábanas",
       "precio": 41990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 29990.0,
       "minimo_fecha": "2026-08-27",
       "metodo": "de_json_ld",
@@ -553,13 +554,13 @@
       ]
     },
     "toallas": {
-      "fallos_seguidos": 252,
+      "fallos_seguidos": 253,
       "ultimo_error": "precio no encontrado en la página"
     },
     "cesto-para-ropa": {
       "nombre": "Cesto para ropa",
       "precio": 39990.0,
-      "visto": "2026-12-31 03:37",
+      "visto": "2026-12-31 16:24",
       "minimo": 1000.0,
       "minimo_fecha": "2026-11-26",
       "metodo": "de_json_ld",
@@ -588,5 +589,5 @@
       ]
     }
   },
-  "actualizado": "2026-12-31 03:37"
+  "actualizado": "2026-12-31 16:24"
 }
